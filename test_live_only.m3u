@@ -1,0 +1,13 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="NASA-TV" tvg-name="NASA TV (Public)" group-title="Live",NASA TV (Public)
+https://nasatv-lh.akamaihd.net/i/NASA_101@319270/master.m3u8
+
+#EXTINF:-1 tvg-id="NASA-UHD" tvg-name="NASA UHD (Public)" group-title="Live",NASA UHD (Public)
+https://nasatv-lh.akamaihd.net/i/NASA_102@319271/master.m3u8
+
+#EXTINF:-1 tvg-id="ESA-WebTV" tvg-name="ESA WebTV (Public)" group-title="Live",ESA WebTV (Public)
+https://esahls.akamaized.net/hls/live/2006596/esacontent/master.m3u8
+
+#EXTINF:-1 tvg-id="DW-English" tvg-name="DW English (Free)" group-title="Live",DW English (Free)
+https://dwstream3-lh.akamaihd.net/i/dwstream3_live@124400/master.m3u8
